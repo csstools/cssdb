@@ -61,16 +61,16 @@
     "test:doc-links": "node tasks/check-doc-links.mjs"
   },
   "devDependencies": {
-    "@mdn/browser-compat-data": "^8.1.8",
-    "browserslist": "^4.29.5",
-    "glob": "^14.0.4",
-    "postcss": "^8.5.32",
+    "@mdn/browser-compat-data": "^8.1.11",
+    "browserslist": "^4.29.6",
+    "glob": "^14.0.7",
+    "postcss": "^8.5.34",
     "postcss-cli": "^12.0.0",
-    "postcss-preset-env": "^11.6.2",
+    "postcss-preset-env": "^11.6.3",
     "semver": "^7.8.6",
-    "stylelint": "^18.0.0",
-    "stylelint-config-standard": "^41.0.0",
-    "web-features": "^3.45.0"
+    "stylelint": "^18.1.0",
+    "stylelint-config-standard": "^41.1.0",
+    "web-features": "^3.48.0"
   },
   "stylelint": {
     "extends": "stylelint-config-standard",
