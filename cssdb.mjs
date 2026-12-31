@@ -47,6 +47,7 @@ export default [
       "edge": "152",
       "firefox": "155",
       "ios_saf": "27",
+      "oculus": "152.1",
       "op_mob": "102",
       "opera": "136",
       "safari": "27",
@@ -553,9 +554,11 @@ export default [
       "edge": "147",
       "firefox": "146",
       "ios_saf": "26",
+      "oculus": "149.1",
       "op_mob": "98",
       "opera": "131",
       "safari": "26",
+      "samsung": "31.0",
       "webview_ios": "26"
     },
     "docs": {},
@@ -598,7 +601,7 @@ export default [
         "link": "https://github.com/csstools/postcss-plugins/tree/main/plugins/postcss-custom-functions"
       }
     ],
-    "vendors_implementations": 1,
+    "vendors_implementations": 2,
     "web-feature": "function"
   },
   {
@@ -2044,8 +2047,10 @@ export default [
       "chrome": "144",
       "edge": "18",
       "firefox": "150",
+      "oculus": "144.0",
       "op_mob": "95",
-      "opera": "128"
+      "opera": "128",
+      "samsung": "31.0"
     },
     "docs": {
       "mdn": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior"
